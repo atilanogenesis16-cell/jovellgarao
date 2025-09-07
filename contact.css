@@ -1,0 +1,187 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #a7d5d3;
+  color: #111;
+}
+
+header {
+  background: #111;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  position: relative;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+nav {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+}
+
+nav a, .dropbtn {
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  font-size: 16px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  position: relative;
+}
+
+nav a:hover, .dropbtn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 5px;
+  background: linear-gradient(45deg, #fda085, #f6d327);
+}
+
+.dropdown {
+  position:relative;
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: white;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px rgba(0,0,0,0.1);
+  z-index: 1;
+  border-radius: 5px;
+  font:bold;
+}
+
+.dropdown-content a {
+  color:  #111;
+  padding: 10px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #f0f0f0;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+#about, #contact {
+  padding: 2rem;
+  text-align: center;
+}
+img{
+    width: 50px;
+    height: 50px;
+}
+
+.animated-btn {
+  background: #fda085;
+  color: #fff;
+  border: none;
+  padding: 1em 2em;
+  border-radius: 30px;
+  font-size: 1.2em;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+.animated-btn:hover {
+  transform: scale(1.1);
+  background: #f6d365;
+}
+.social-icons img {
+  margin: 0 0.5em;
+  vertical-align: middle;
+}
+
+.banner {
+  width: 100vw;
+  max-width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: white;
+  margin-bottom: 20px;
+  margin-left: calc(-50vw + 50%);
+  position:relative;
+}
+.banner img {
+  width: 100vw;
+  max-width: 150%;
+  height: auto;
+  border-radius: 0;
+  box-shadow: 0 2px 8px rgb(203, 201, 201);
+  position:none;
+}
+footer {
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  height: 25px;
+  background-color: #fafdfa;
+  position:relative;
+  margin-top: 10%;
+
+}
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 5px;
+  align-items: center;
+}
+.social-icons a img:hover {
+  opacity: 1;
+}
+a{
+ 
+ text-decoration:none;
+}
+body{
+  position: relative;
+}
+.contact {
+  color: rgb(4, 4, 4);
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.contact form {
+  max-width: 400px;
+  margin: auto;
+  background-color: linear-gradient(45deg, #0e6b47, #48f4cf);
+  margin-bottom: 100px;
+}
+
+.contact input, .contact textarea {
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  border: none;
+  border-radius: 5px;
+}
+
+.contact button {
+  padding: 0.7rem 1.5rem;
+  background: #0061a8;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+button:hover {
+  background: #0f996d;
+  color: #0e8e52;
+  transform: translateY(1470px, -103px);
+  transition: 0.2s ease-in-out;
+}
+
